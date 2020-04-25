@@ -1,0 +1,1 @@
+# TypeScirpt勉強メモ
